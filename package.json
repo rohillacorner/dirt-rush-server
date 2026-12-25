@@ -1,0 +1,12 @@
+{
+  "name": "dirt-rush-server",
+  "version": "1.0.0",
+  "description": "Dirt Rush online names and top 5 scores",
+  "main": "dirt-rush-server.js",
+  "scripts": {
+    "start": "node dirt-rush-server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
